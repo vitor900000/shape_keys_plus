@@ -1,7 +1,9 @@
 import bpy
 
-from . import core
+from shape_keys_plus import core
 
+class SKP_SelectionItem(bpy.types.PropertyGroup):
+    name: bpy.props.StringProperty()
 
 class CopyCustomization(bpy.types.PropertyGroup):
     def get_slider_min(self):
@@ -77,9 +79,7 @@ class CopyCustomization(bpy.types.PropertyGroup):
 
 
 class KeyProperties(bpy.types.PropertyGroup):
-    selections: bpy.props.CollectionProperty(
-        type=bpy.types.PropertyGroup,
-        name=core.strings['Selections'])
+    selections: bpy.props.CollectionProperty(type=SKP_SelectionItem)
     
     copy_customization: bpy.props.PointerProperty(
         type=CopyCustomization,
