@@ -2,7 +2,7 @@
 
 Original code was made by [Michael Glen Montague](https://github.com/MichaelGlenMontague) and can be founded here [Shape Keys+](https://github.com/MichaelGlenMontague/shape_keys_plus)
 
-This fork was made only to make it work on Blender 5+.
+This fork was made only to make it compatible with Blender 5+.
 
 # Shape Keys+
 
