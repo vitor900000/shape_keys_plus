@@ -2,8 +2,8 @@ import bpy
 
 from bpy.app.translations import pgettext_data
 
-from .. import core
-from .. import memory
+from shape_keys_plus import core
+from shape_keys_plus import memory
 
 
 def is_folder(key):
@@ -108,7 +108,10 @@ def select(i, v):
     i = str(i)
     
     if v:
-        core.utils.get(selections, i, selections.add()).name = i
+        item = selections.get(i)
+        if item is None:
+            item = selections.add()
+            item.name = i
     else:
         while i in selections:
             selections.remove(selections.find(i))
