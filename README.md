@@ -1,10 +1,10 @@
-# Shape Keys+
-
 # Patched for Blender 5+
 
-Original code is made by [Michael Glen Montague](https://github.com/MichaelGlenMontague) and can be founded here [Shape Keys+](https://github.com/MichaelGlenMontague/shape_keys_plus)
-This fork is to only make it work on Blender 5+.
+Original code was made by [Michael Glen Montague](https://github.com/MichaelGlenMontague) and can be founded here [Shape Keys+](https://github.com/MichaelGlenMontague/shape_keys_plus)
 
+This fork was made only make it work on Blender 5+.
+
+# Shape Keys+
 
 A free [Blender](https://www.blender.org/) add-on that grants ***Shape Keys+,*** a plus-size panel containing extra features for creating, sorting, viewing, and driving shape keys.
 
